@@ -1,0 +1,333 @@
+/* ================= PAGE BANNER ================= */
+
+.page-banner {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    padding: 0 50PX;
+}
+
+/* Ảnh banner */
+.banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Chữ đè lên giữa */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.banner-text h1 {
+    color: #fff;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    text-transform: uppercase;
+}
+/* ===SẮP XẾP === */
+.sort-box{
+  text-align:right;
+  margin-top: 15px;
+  margin-right: 100px;
+}
+
+.sort-box select{
+  padding:10px 14px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font-size:15px;
+  cursor:pointer;
+}
+
+/* ===== LAYOUT 2 CỘT ===== */
+.shop-container {
+  display: flex;
+  gap: 30px;
+  padding: 10px 80px;   /* giảm padding trên dưới */
+  align-items: flex-start; /* 🔥 quan trọng */
+}
+
+/* ===== FILTER ===== */
+.filter-sidebar {
+  width: 260px;
+}
+
+.filter-group {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.filter-group h4 {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+/* ===== THANH MỨC GIÁ ===== */
+
+.price-range-wrapper {
+  position: relative;
+  width: 100%;
+  height: 50px;
+}
+
+/* ===== THANH NỀN ===== */
+.price-range-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #dcdcdc;
+  transform: translateY(-50%);
+  border-radius: 3px;
+  z-index: 1;
+}
+/* Vạch chia nhỏ */
+.price-range-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 36px;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: repeating-linear-gradient(
+    to right,
+    #999,
+    #999 1px,
+    transparent 1px,
+    transparent 8px
+  );
+  opacity: 0.6;
+}
+/* ===== THANH HIGHLIGHT ===== */
+.price-highlight {
+  position: absolute;
+  top: 50%;
+  height: 4px;
+  background: #000;
+  transform: translateY(-50%);
+  border-radius: 3px;
+  z-index: 2;
+}
+
+/* ===== RANGE ===== */
+.price-range-wrapper input[type="range"] {
+  position: absolute;
+  width: 100%;
+  height: 50px;
+  top: 0;
+  pointer-events: none;
+  -webkit-appearance: none;
+  background: none;
+  z-index: 3;
+}
+
+/* Ẩn track */
+.price-range-wrapper input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  background: transparent;
+}
+
+/* ===== THUMB CHUẨN ===== */
+.price-range-wrapper input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  pointer-events: all;
+  width: 22px;
+  height: 22px;
+  background: #fff;
+  border-radius: 50%;
+  border: 3px solid #000;
+  cursor: pointer;
+
+  /* 🔥 QUAN TRỌNG: căn đúng tâm thanh */
+  margin-top: -9px;
+
+  z-index: 5;
+  position: relative;
+}
+
+.price-range-wrapper input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+/* Firefox */
+.price-range-wrapper input[type="range"]::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  background: #fff;
+  border-radius: 50%;
+  border: 3px solid #000;
+  cursor: pointer;
+}
+
+/* ===== PRICE DISPLAY ===== */
+
+.price-display {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ===== SIZE GRID ===== */
+.size-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.size-btn {
+  padding: 8px 0;
+  border: 1px solid #000;      /* Viền đen */
+  background: #fff;            /* Nền trắng */
+  color: #000;                 /* Chữ đen */
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.size-btn:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Khi đã chọn */
+.size-btn.active {
+  background: #000;
+  color: #fff;
+}
+
+/* ===== PRODUCT GRID ===== */
+.product-list {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* ===== PRODUCT CARD ===== */
+
+.product-card {
+  width: 100%;
+  margin-bottom: 0;
+  text-align: center;
+  position: relative;
+  border: 1px solid #eee;
+  padding: 16px;
+  background: #fff;
+
+  height: 350px;              /* 🔥 GIỚI HẠN CHIỀU CAO */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  transition: 0.3s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+/* ===== IMAGE WRAPPER ===== */
+.product-img {
+  height: 260px;
+  background: #f6f6f6;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 16px;
+  overflow: hidden;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform .4s ease;
+}
+
+.product-card:hover .product-img img {
+  transform: scale(1.05);
+}
+
+/* ===== TEXT ===== */
+.product-name {
+  margin-top: 14px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.product-price {
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.product-link {
+  text-decoration: none;   /* 🔥 bỏ gạch chân */
+  color: #000;             /* 🔥 màu đen */
+  display: block;          /* giúp toàn bộ card clickable */
+}
+
+.product-link:visited {
+  color: #000;             /* 🔥 không đổi màu sau khi click */
+}
+
+/* ===== FAVORITE BTN ===== */
+.fav-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  cursor: pointer;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,.15);
+  transition: .2s;
+}
+
+.fav-btn:hover {
+  transform: scale(1.1);
+}
+
+.fav-btn i {
+  color: #111;
+}
+
+.fav-btn.active i {
+  color: #e53935;
+}
+input[type="checkbox"] {
+  accent-color: #000;   /* 🔥 đổi màu tick sang đen */
+}

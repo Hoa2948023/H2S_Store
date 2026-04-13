@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thông tin tài khoản</title>
+  <link rel="stylesheet" href="css/account.css" />
+  <script src="script/account.js" defer></script>
+</head>
+<body>
+
+  <div class="page">
+    <div class="wrap">
+      <!-- LEFT -->
+      <aside class="sidebar">
+        <div class="sidebar-box">
+          <a class="sidebar-header" href="Account.html">My Account</a>
+
+          <ul class="menu">
+            <li><a href="MyOrder.html">Đơn đặt hàng của tôi</a></li>
+            <li><a href="Wishlist.html">Danh sách yêu thích của tôi</a></li>
+          </ul>
+
+          <div class="divider"></div>
+
+          <ul class="menu">
+            <li><a href="Address.html">Sổ địa chỉ</a></li>
+            <li>
+              <a class="active" href="Infor.html">
+                Thông tin tài khoản
+              </a>
+            </li>
+          </ul>
+
+          <div class="divider"></div>
+
+          <ul class="menu">
+            <li><a href="Newsletter.html">Đăng ký nhận bản tin</a></li>
+            <li><a href="Social.html">My Social Accounts</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- RIGHT -->
+      <main class="main">
+        <div class="top-title">Chỉnh sửa thông tin tài khoản</div>
+
+        <h1 class="page-title">Thông tin tài khoản</h1>
+        <div class="rule"></div>
+
+        <form class="account-form" id="accountForm" autocomplete="on">
+          <div class="field">
+            <label for="firstName">Tên <span class="req">*</span></label>
+            <input id="firstName" name="firstName" type="text" required />
+          </div>
+
+          <div class="field">
+            <label for="lastName">Họ <span class="req">*</span></label>
+            <input id="lastName" name="lastName" type="text"required />
+          </div>
+
+          <div class="field">
+            <label>Ngày sinh <span class="req">*</span></label>
+            <div class="dob-grid">
+              <div class="select-wrap">
+                <select id="dobDay" name="dobDay" required></select>
+              </div>
+              <div class="select-wrap">
+                <select id="dobMonth" name="dobMonth" required></select>
+              </div>
+              <div class="select-wrap">
+                <select id="dobYear" name="dobYear" required></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="gender">Giới tính <span class="req">*</span></label>
+            <div class="select-wrap">
+              <select id="gender" name="gender" required>
+                <option value="Chọn giới tính" selected>Vui lòng chọn giới tính</option>
+                <option value="Nam" >Nam</option>
+                <option value="Nữ">Nữ</option>
+                <option value="Khác">Khác</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="phone">Số điện thoại <span class="req">*</span></label>
+            <div class="phone-row">
+              <input id="phone" name="phone" type="tel" required />
+              <button type="button" class="hint" aria-label="Trợ giúp" title="Nhập số điện thoại gồm mã quốc gia và số.">?</button>
+            </div>
+          </div>
+
+          <div class="checks">
+            <label class="check">
+              <input type="checkbox" id="changeEmail" />
+              <span>Thay đổi Email</span>
+            </label>
+
+            <label class="check">
+              <input type="checkbox" id="changePassword" />
+              <span>Đổi mật khẩu</span>
+            </label>
+          </div>
+
+          <button class="btn-save" type="submit">Lưu</button>
+        </form>
+      </main>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tìm kiếm | H2T Sneakers</title>
+
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/home.css">
+  <link rel="stylesheet" href="styles/search.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar">
+    <div class="top-left lang-switch" id="langSwitch">
+      <img id="langFlag" src="https://flagcdn.com/w20/vn.png" alt="VN">
+      <span id="langText">VN</span>
+    </div>
+
+    <div class="top-right">
+      <a href="#"><span class="material-symbols-outlined">location_on</span> Cửa hàng</a>
+      <a href="#"><span class="material-symbols-outlined">local_shipping</span> Theo dõi đơn</a>
+      <a href="#"><span class="material-symbols-outlined">help</span> Trợ giúp</a>
+    </div>
+  </div>
+
+  <!-- ===== MAIN NAV ===== -->
+  <div class="main-nav">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <a href="index.html">
+        <img src="Backend/images/logo.png" alt="H2T Sneakers">
+      </a>
+    </div>
+
+    <!-- MENU -->
+    <nav class="menu">
+      <div class="menu-item"><a href="index.html">Trang Chủ</a></div>
+
+      <div class="menu-item has-sub">
+        <a href="shoes.html">Giày</a>
+        <div class="sub-menu">
+          <a href="#">Cổ cao</a>
+          <a href="#">Cổ thấp</a>
+          <a href="#">Classic Chuck</a>
+          <a href="#">Run Star Trainer</a>
+          <a href="#">Giày đế cao</a>
+        </div>
+      </div>
+
+      <div class="menu-item has-sub">
+        <a href="#">Trang Phục</a>
+        <div class="sub-menu">
+          <a href="#">Quần</a>
+          <a href="#">Áo</a>
+          <a href="#">Áo khoác</a>
+        </div>
+      </div>
+
+      <div class="menu-item has-sub">
+        <a href="#">Phụ Kiện</a>
+        <div class="sub-menu">
+          <a href="#">Balo</a>
+          <a href="#">Túi</a>
+          <a href="#">Nón</a>
+          <a href="#">Khác</a>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <a href="#">Phiên bản giới hạn</a>
+      </div>
+      <div class="menu-item has-sub">
+                <a href="#">Sản phẩm mới</a>
+                <div class="sub-menu">
+                    <a href="#">Tin tức</a>
+                    <a href="#">Bài PR sản phẩm</a>
+                </div>
+            </div>
+    </nav>
+
+    <!-- ICONS -->
+    <div class="nav-icons" id="navUser">
+
+      <!-- USER -->
+      <div class="nav-icon user-icon-wrapper" id="userIcon">
+        <span class="material-symbols-outlined user-icon">person</span>
+
+        <div id="userMenu" class="user-menu">
+          <span id="userName" class="user-name">Hi, User</span>
+          <span class="dropdown-arrow">▾</span>
+
+          <div class="user-dropdown">
+            <a href="account.html">Account</a>
+            <a href="#" id="logoutBtn">Logout</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAVORITE -->
+    <div class="fav-wrapper">
+  <a href="account.html#favorites" class="nav-icon fav-header">
+    <span class="material-symbols-outlined">favorite</span>
+    <span class="fav-count" id="favCount">0</span>
+  </a>
+
+  <!-- PREVIEW FAVORITES -->
+  <div class="fav-preview" id="favPreview"></div>
+</div>
+
+      <!-- BAG -->
+      <!-- BAG -->
+<a href="account/cart.html" class="nav-icon cart-icon">
+  <span class="material-symbols-outlined">shopping_bag</span>
+  <span class="cart-count" id="cartCount">0</span>
+</a>
+
+
+      <!-- SEARCH -->
+      <!-- SEARCH -->
+
+
+
+  <!-- chỉ đổi icon search thành X -->
+  <div class="nav-icons">
+    <a href="index.html" class="nav-icon">
+      <span class="material-symbols-outlined">close</span>
+    </a>
+  </div>
+</header>
+
+<section class="search-layout">
+
+  <!-- ===== LEFT CATEGORY (FIXED) ===== -->
+  <div class="search-categories">
+
+  <!-- LEFT BIG COLUMN -->
+  <div class="category-left">
+    <div class="category-card big">
+      <img src="Backend/images/shose.png" alt="Shoes">
+      <div class="category-overlay">
+        <h3>Shoes</h3>
+        <ul>
+          <li><a href="shoes.html?category=high-top">High Top</a></li>
+          <li><a href="shoes.html?category=low-top">Low Top</a></li>
+          <li><a href="shoes.html?category=run-star-trainer">Run Star Trainer</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="category-card big">
+      <img src="Backend/images/apparel.png" alt="Apparel">
+      <div class="category-overlay">
+        <h3>Apparel</h3>
+        <ul>
+          <li><a href="#">Tops</a></li>
+          <li><a href="#">Pants</a></li>
+          <li><a href="#">Jackets</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT SMALL COLUMN -->
+  <div class="category-right">
+    <div class="category-card small">
+      <img src="Backend/images/Accessories.png" alt="Accessories">
+      <div class="category-overlay center">
+        <h3>Accessories</h3>
+      </div>
+    </div>
+
+    <div class="category-card small">
+      <img src="Backend/images/limited.png" alt="Limited">
+      <div class="category-overlay center">
+        <h3>Limited</h3>
+      </div>
+    </div>
+
+    <div class="category-card small">
+      <img src="Backend/images/other.png" alt="Others">
+      <div class="category-overlay center">
+        <h3>Others</h3>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+  <!-- ===== RIGHT SEARCH ===== -->
+  <div class="search-main">
+    <h1>SEARCH</h1>
+
+  <div class="search-box">
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="WHAT ARE YOU LOOKING FOR?"
+  >
+</div>
+
+
+    <div id="topSearches">
+      <h2 class="top-search-title">TOP SEARCHES</h2>
+    </div>
+
+    <div id="searchResults" class="search-results"></div>
+  </div>
+
+</section>
+
+
+
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h4>Never Miss a Beat</h4>
+            <p>
+                Be the first to hear about product launches,
+                collaborations, and more when you sign up for our emails.
+            </p>
+
+            <div class="email-box">
+    <input type="email" placeholder="Enter your email address">
+    <button type="submit">
+        <span class="arrow">→</span>
+    </button>
+</div>
+
+
+            <small>
+                By signing up, you agree to receive any communications from us and
+                you have read our <a href="#">Privacy Policy</a> and
+                <a href="#">Terms & Conditions</a>.
+            </small>
+        </div>
+
+        <div class="footer-col">
+    <h4>Find a Store</h4>
+    <p>Follow Us:</p>
+    <div class="social">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+    </div>
+</div>
+
+
+        <div class="footer-col">
+            <h4>Get Help</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Order Status</a>
+            <a href="#">FAQs</a>
+            <a href="#">Size Guide</a>
+            <a href="#">Return Policy</a>
+            <a href="#">How to Order</a>
+            <a href="#">Shipping & Delivery Information</a>
+            <a href="#">Payment Information</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>About Us</h4>
+            <a href="#">About Converse</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © Copyright 2023 Magna Management Asia (MMA) Co., Ltd. All rights reserved.<br>
+        Address: Unit14-02, 14th Floor, Lottery Tower, 10Km Nguyen Trai, Ward 09,
+        District 5, HCMC, Viet Nam | Tax code: 0314853023 | Hotline: 028.38301111 Ext. 0
+    </div>
+</footer>
+
+
+<!-- ================= SIGN IN MODAL ================= -->
+<div class="auth-overlay" id="authOverlay">
+  <div class="auth-modal">
+
+    <button class="auth-close" id="closeAuth">&times;</button>
+
+    <h2>Sign In</h2>
+
+    <p class="auth-switch">
+      Don’t have an account? <a href="Register.html">Sign Up</a>
+    </p>
+
+    <form id="loginForm">
+      <label>Email</label>
+      <input type="email" required>
+
+      <label>Password</label>
+      <input type="password" required>
+
+      <button type="submit" class="auth-btn">Sign In</button>
+    </form>
+
+    <a href="ForgotPwd.html" class="forgot-pass">
+  Forgot Your Password?
+</a>
+
+    <button type="button" class="google-btn" id="googleLoginBtn">
+      <i class="fa-brands fa-google"></i>
+      Sign in with Google
+    </button>
+
+  </div>
+</div>
+
+<!-- ================= SCRIPTS ================= -->
+ <script src="js/user-storage.js"></script>
+<script src="js/search.js"></script>
+<script src="js/script.js"></script>
+<script src="js/auth-modal.js"></script>
+<script type="module" src="js/firebase-auth.js"></script>
+<script type="module" src="js/login.js"></script>
+<script src="js/favorite.js"></script>
+<script src="js/auth-header.js"></script>
+
+
+</body>
+</html>

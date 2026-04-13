@@ -1,0 +1,322 @@
+[{
+  "_id": {
+    "$oid": "69a53745d9b63d24c582a57b"
+  },
+  "name": "Converse Chuck Taylor Low",
+  "category": "giay",
+  "subCategory": "co-thap",
+  "price": 1890000,
+  "isActive": true,
+  "isNew": true,
+  "isTrending": false,
+  "createdAt": "2025-01-02T00:00:00.000Z",
+  "totalStock": 50,
+  "variants": [
+    {
+      "color": "Xanh Navy",
+      "image": "http://localhost:3000/images/chuck-low_1.png",
+      "sizes": [
+        {
+          "size": 36,
+          "quantity": 5
+        },
+        {
+          "size": 37,
+          "quantity": 6
+        },
+        {
+          "size": 38,
+          "quantity": 8
+        },
+        {
+          "size": 39,
+          "quantity": 7
+        },
+        {
+          "size": 40,
+          "quantity": 9
+        },
+        {
+          "size": 41,
+          "quantity": 5
+        },
+        {
+          "size": 42,
+          "quantity": 4
+        },
+        {
+          "size": 43,
+          "quantity": 3
+        },
+        {
+          "size": 44,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "color": "Đen",
+      "image": "http://localhost:3000/images/chuck-low.png",
+      "sizes": [
+        {
+          "size": 36,
+          "quantity": 4
+        },
+        {
+          "size": 38,
+          "quantity": 6
+        },
+        {
+          "size": 39,
+          "quantity": 7
+        },
+        {
+          "size": 40,
+          "quantity": 8
+        },
+        {
+          "size": 41,
+          "quantity": 5
+        },
+        {
+          "size": 42,
+          "quantity": 4
+        },
+        {
+          "size": 43,
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "description": "Giày Thể Thao Converse Chuck Taylor All Star High Top Platform mang đậm tinh thần cổ điển đặc trưng của dòng Chuck Taylor huyền thoại, nhưng được nâng cấp với thiết kế hiện đại và cá tính hơn. Tông màu nâu đỏ trầm ấm tạo cảm giác mạnh mẽ, thời thượng, dễ dàng phối hợp với nhiều phong cách khác nhau từ năng động, streetwear đến casual hằng ngày. Logo tròn Converse All Star ở má ngoài vẫn được giữ nguyên như một dấu ấn biểu tượng không thể thay thế.\nPhần thân giày được làm từ chất liệu canvas cao cấp, bền bỉ và thoáng khí, mang lại cảm giác thoải mái khi mang trong thời gian dài. Các đường chỉ may trắng nổi bật trên nền vải nâu đỏ tạo điểm nhấn tinh tế, đồng thời tăng thêm nét cá tính cho tổng thể thiết kế. Dây giày màu trắng cổ điển kết hợp cùng các khoen kim loại chắc chắn giúp điều chỉnh độ ôm chân linh hoạt và đảm bảo sự vừa vặn.\nĐiểm đặc biệt của phiên bản này nằm ở phần đế platform dày, giúp tăng chiều cao đáng kể nhưng vẫn giữ được sự êm ái và ổn định khi di chuyển. Đế ngoài bằng cao su với thiết kế răng cưa độc đáo không chỉ tăng độ bám và chống trượt hiệu quả mà còn tạo nên vẻ ngoài mạnh mẽ, khác biệt so với các phiên bản truyền thống. Sự kết hợp giữa nét cổ điển và chi tiết đế hiện đại mang đến một diện mạo mới lạ, phù hợp cho những ai yêu thích sự phá cách.\nVới kiểu dáng unisex, đôi giày này phù hợp cho cả nam và nữ, dễ dàng sử dụng trong nhiều hoàn cảnh như đi học, đi chơi, dạo phố hoặc tham gia các hoạt động thường ngày. Đây là lựa chọn lý tưởng cho những ai muốn khẳng định phong cách cá nhân nhưng vẫn giữ được sự tinh tế và linh hoạt trong cách phối đồ."
+},
+{
+  "_id": {
+    "$oid": "69a5376ed9b63d24c582a57d"
+  },
+  "name": "Converse Chuck 70 High Top",
+  "category": "giay",
+  "subCategory": "co-cao",
+  "price": 2490000,
+  "isActive": true,
+  "isNew": false,
+  "isTrending": true,
+  "createdAt": "2025-01-05T00:00:00.000Z",
+  "totalStock": 36,
+  "variants": [
+    {
+      "color": "Đen",
+      "image": "http://localhost:3000/images/chuck70-high.png",
+      "sizes": [
+        {
+          "size": 36,
+          "quantity": 4
+        },
+        {
+          "size": 37,
+          "quantity": 6
+        },
+        {
+          "size": 39,
+          "quantity": 5
+        },
+        {
+          "size": 40,
+          "quantity": 7
+        },
+        {
+          "size": 41,
+          "quantity": 4
+        },
+        {
+          "size": 42,
+          "quantity": 6
+        },
+        {
+          "size": 43,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "color": "Trắng",
+      "image": "http://localhost:3000/images/chuck70-white.png",
+      "sizes": [
+        {
+          "size": 36,
+          "quantity": 3
+        },
+        {
+          "size": 37,
+          "quantity": 5
+        },
+        {
+          "size": 38,
+          "quantity": 6
+        },
+        {
+          "size": 39,
+          "quantity": 4
+        },
+        {
+          "size": 40,
+          "quantity": 5
+        },
+        {
+          "size": 42,
+          "quantity": 4
+        },
+        {
+          "size": 43,
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "description": "Đôi Converse cổ cao màu đen này nhìn là thấy “chất” ngay từ ánh nhìn đầu tiên. Vẫn giữ form High Top huyền thoại nhưng được làm mới với phần đế dày cá tính và những chi tiết cắt khối độc đáo, tạo cảm giác mạnh mẽ và hiện đại hơn hẳn phiên bản truyền thống. Tông đen chủ đạo kết hợp cùng dây trắng và logo tròn đặc trưng bên hông giúp tổng thể vừa nổi bật vừa cực kỳ dễ phối đồ.\nPhần thân giày được làm từ chất liệu canvas bền chắc, đứng form và thoáng khí, mang lại cảm giác thoải mái khi mang cả ngày. Các đường chỉ trắng chạy dọc thân tạo điểm nhấn rõ nét, làm nổi bật cấu trúc thiết kế. Logo Converse All Star quen thuộc vẫn được đặt ở vị trí đặc trưng, giữ trọn tinh thần biểu tượng của dòng Chuck Taylor kinh điển.\nĐiểm đặc biệt của phiên bản này nằm ở phần đế cao su màu trắng ngà với thiết kế dày dặn và có các chi tiết phân tầng cá tính. Không chỉ giúp tăng chiều cao nhẹ nhàng, phần đế còn mang lại độ ổn định và bám tốt khi di chuyển. Mũi giày cao su chắc chắn cùng phần viền đế nổi bật tạo nên tổng thể hài hòa nhưng vẫn đầy cá tính.\nĐây là mẫu giày phù hợp cho những ai yêu thích phong cách streetwear hiện đại nhưng vẫn muốn giữ nét cổ điển đặc trưng. Mang đi học, đi chơi hay dạo phố đều hợp vibe, vừa tôn dáng vừa thể hiện rõ gu thời trang riêng của bạn."
+},
+{
+  "_id": {
+    "$oid": "69a5378ed9b63d24c582a57f"
+  },
+  "name": "Chuck 70 Canvas",
+  "category": "giay",
+  "subCategory": "co-cao",
+  "price": 2300000,
+  "isActive": true,
+  "isNew": true,
+  "isTrending": true,
+  "createdAt": "2025-01-04T00:00:00.000Z",
+  "totalStock": 28,
+  "variants": [
+    {
+      "color": "Đen",
+      "image": "http://localhost:3000/images/chuck70-black.png",
+      "sizes": [
+        {
+          "size": 37,
+          "quantity": 5
+        },
+        {
+          "size": 38,
+          "quantity": 0
+        },
+        {
+          "size": 39,
+          "quantity": 0
+        },
+        {
+          "size": 41,
+          "quantity": 5
+        },
+        {
+          "size": 42,
+          "quantity": 4
+        },
+        {
+          "size": 43,
+          "quantity": 3
+        },
+        {
+          "size": 44,
+          "quantity": 0
+        }
+      ]
+    }
+  ],
+  "description": "Giày Thể Thao Converse Chuck Taylor All Star High Top màu trắng là biểu tượng kinh điển của phong cách tối giản và thanh lịch. Sắc trắng tinh khôi mang lại cảm giác nhẹ nhàng, trẻ trung và cực kỳ dễ phối đồ. Dù kết hợp với quần jean, quần short hay chân váy, đôi giày vẫn tạo nên tổng thể hài hòa và nổi bật một cách tự nhiên.\nPhần thân giày được làm từ chất liệu canvas cao cấp, thoáng khí và bền chắc, giúp mang lại cảm giác thoải mái khi sử dụng trong thời gian dài. Logo Converse All Star tròn đặc trưng ở má trong vẫn giữ nguyên thiết kế huyền thoại, tạo điểm nhấn nhận diện quen thuộc. Dây giày trắng đồng bộ cùng các khoen kim loại chắc chắn giúp điều chỉnh độ ôm chân linh hoạt và tăng thêm nét cổ điển.\nĐế cao su màu trắng ngà kết hợp đường kẻ đỏ – đen đặc trưng chạy dọc thân đế tạo nên dấu ấn riêng của dòng Chuck Taylor. Phần mũi giày bọc cao su giúp tăng độ bền và bảo vệ tốt hơn trong quá trình sử dụng. Thiết kế cổ cao không chỉ tôn dáng mà còn mang lại phong cách năng động, cá tính.\nVới kiểu dáng unisex và phong cách vượt thời gian, đây là đôi giày cơ bản nhưng không bao giờ lỗi mốt. Phù hợp cho đi học, đi làm, dạo phố hay du lịch, Converse trắng cổ cao luôn là lựa chọn an toàn nhưng vẫn đủ nổi bật để thể hiện gu thời trang riêng của bạn."
+},
+{
+  "_id": {
+    "$oid": "69a537a9d9b63d24c582a581"
+  },
+  "name": "Converse Chuck Taylor Low",
+  "category": "giay",
+  "subCategory": "co-thap",
+  "price": 1890000,
+  "isActive": true,
+  "isNew": true,
+  "isTrending": false,
+  "createdAt": "2025-01-02T00:00:00.000Z",
+  "totalStock": 50,
+  "variants": [
+    {
+      "color": "Xanh Navy",
+      "image": "http://localhost:3000/images/chuck-low_1.png",
+      "sizes": [
+        {
+          "size": 36,
+          "quantity": 5
+        },
+        {
+          "size": 37,
+          "quantity": 6
+        },
+        {
+          "size": 38,
+          "quantity": 8
+        },
+        {
+          "size": 39,
+          "quantity": 7
+        },
+        {
+          "size": 40,
+          "quantity": 9
+        },
+        {
+          "size": 41,
+          "quantity": 5
+        },
+        {
+          "size": 42,
+          "quantity": 4
+        },
+        {
+          "size": 43,
+          "quantity": 3
+        },
+        {
+          "size": 44,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "color": "Đen",
+      "image": "http://localhost:3000/images/chuck-low.png",
+      "sizes": [
+        {
+          "size": 36,
+          "quantity": 4
+        },
+        {
+          "size": 38,
+          "quantity": 6
+        },
+        {
+          "size": 39,
+          "quantity": 7
+        },
+        {
+          "size": 40,
+          "quantity": 8
+        },
+        {
+          "size": 41,
+          "quantity": 5
+        },
+        {
+          "size": 42,
+          "quantity": 4
+        },
+        {
+          "size": 43,
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "description": "Đôi Converse cổ thấp màu đen này nhìn qua thì tưởng basic, nhưng càng nhìn kỹ càng thấy “có gì đó”. Vẫn là form low-top quen thuộc, vẫn là canvas đen – trắng kinh điển, nhưng từng đường chỉ trắng nổi bật trên nền đen lại tạo cảm giác như một bản vẽ phác thảo đầy ngẫu hứng. Nhẹ nhàng thôi nhưng đủ để người ta phải ngoái nhìn thêm một lần.\nPhần thân giày làm từ canvas dày dặn, đứng form nhưng không cứng nhắc. Dây trắng ngà thay vì trắng tinh tạo cảm giác hơi vintage, kết hợp cùng phần đế cao su màu kem mang lại vibe cổ điển pha chút bụi bặm. Đường kẻ đen chạy dọc thân đế như một nét chấm phá nhỏ nhưng làm tổng thể trông gọn và sắc hơn hẳn.\nThiết kế cổ thấp giúp đôi giày linh hoạt, dễ mang, dễ tháo và cực kỳ dễ phối đồ. Từ quần jean rách, quần ống rộng cho tới outfit tối giản all-black hay tone sáng nhẹ nhàng, đôi này đều “cân” được hết. Mang vào không quá phô trương nhưng lại toát lên cảm giác có gu – kiểu người không cần nói nhiều nhưng vẫn nổi bật.\nĐây là mẫu giày dành cho những ai thích sự tối giản nhưng không hề nhạt nhòa. Một chút cổ điển, một chút hiện đại, một chút bụi – tất cả gói gọn trong một thiết kế tưởng chừng rất quen nhưng lại chẳng hề tầm thường."
+}]

@@ -1,0 +1,49 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+/* Title */
+.title {
+    margin: 30px 0 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Container */
+.mix-container {
+    position: relative;
+    width: 420px;   /* tăng nhẹ để model rõ hơn */
+    margin: 0 auto;
+}
+
+/* Model */
+.model {
+    width: 100%;
+    display: block;
+}
+
+/* Shoes chỉnh theo ảnh bạn gửi */
+.shoes {
+    position: absolute;
+    bottom: 35px;          /* nâng cao lên */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;          /* giảm kích thước */
+    filter: drop-shadow(0px 5px 8px rgba(0,0,0,0.25));
+}
+
+/* Back */
+.back {
+    margin-top: 30px;
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Giỏ hàng của tôi</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../styles/style.css" />
+  <link rel="stylesheet" href="cart.css" />
+  <link rel="stylesheet" href="account.css" />
+
+  <!-- Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+<div class="page-wrapper">
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="top-bar">
+    <div class="top-left lang-switch">
+      <img src="https://flagcdn.com/w20/vn.png" alt="VN" />
+      <span>VN</span>
+    </div>
+    <div class="top-right">
+      <a href="#"><span class="material-symbols-outlined">location_on</span> Cửa hàng</a>
+      <a href="#"><span class="material-symbols-outlined">local_shipping</span> Theo dõi đơn</a>
+      <a href="#"><span class="material-symbols-outlined">help</span> Trợ giúp</a>
+    </div>
+  </div>
+
+  <div class="main-nav">
+    <div class="logo">
+      <a href="../index.html">
+        <img src="../Backend/images/logo.png" alt="H2T Sneakers" />
+      </a>
+    </div>
+
+   <nav class="menu">
+            <div class="menu-item"><a href="../index.html">Trang chủ</a></div>
+
+            <div class="menu-item has-sub">
+                <a href="../shoes.html">Giày</a>
+                <div class="sub-menu">
+                    <a href="../shoes.html?category=co-cao">Cổ cao</a>
+                    <a href="../shoes.html?category=co-thap">Cổ thấp</a>
+                    <a href="../shoes.html?category=classic-chuck">Classic Chuck</a>
+                    <a href="../shoes.html?category=run-star-trainer">Run Star Trainer</a>
+                    <a href="../shoes.html?category=de-cao">Giày đế cao</a>
+                </div>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Trang Phục</a>
+                <div class="sub-menu">
+                    <a href="#">Quần</a>
+                    <a href="#">Áo</a>
+                    <a href="#">Áo khoác</a>
+                </div>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Phụ Kiện</a>
+                <div class="sub-menu">
+                    <a href="#">Balo</a>
+                    <a href="#">Túi</a>
+                    <a href="#">Nón</a>
+                    <a href="#">Khác</a>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <a href="#">Phiên bản giới hạn</a>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Sản phẩm mới</a>
+                
+            </div>
+        </nav>
+
+    <div class="nav-icons">
+
+      <!-- USER -->
+      <div class="nav-icon user-icon-wrapper" id="userIcon">
+        <span class="material-symbols-outlined">person</span>
+
+        <div id="userMenu" class="user-menu">
+          <span id="userName">Hi, User</span>
+          <span class="dropdown-arrow">▾</span>
+          <div class="user-dropdown">
+            <a href="account.html">Account</a>
+            <a href="#" id="logoutBtn">Logout</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAVORITE -->
+      <a href="wishlist.html" class="nav-icon fav-header">
+        <span class="material-symbols-outlined">favorite</span>
+        <span class="fav-count" id="favCount">0</span>
+      </a>
+
+      <!-- CART -->
+      <a href="cart.html" class="nav-icon" id="cartBtn">
+        <span class="material-symbols-outlined">shopping_bag</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+
+      <!-- SEARCH -->
+      <a href="../search.html" class="search-icon">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </a>
+
+    </div>
+  </div>
+</header>
+
+<!-- ================= CART ================= -->
+<main class="cart-container">
+
+  <h1 class="cart-title">Giỏ hàng của tôi</h1>
+
+  <!-- CART LIST -->
+  <section class="cart-content">
+
+    <div id="cartList" class="cart-list">
+      <!-- cart.js render cart-item -->
+    </div>
+
+    <!-- EMPTY -->
+    <div id="cartEmpty" class="cart-empty" hidden>
+      🛒 Giỏ hàng của bạn đang trống
+    </div>
+
+  </section>
+
+  <!-- CHECKOUT BAR -->
+  <section class="cart-checkout" id="cartSummary" hidden>
+
+    <div class="checkout-left">
+      Đã chọn <strong id="selectedCount">0</strong> sản phẩm
+    </div>
+
+    <div class="checkout-spacer"></div>
+
+    <div class="checkout-right">
+      <strong id="cartTotal">0₫</strong>
+      <button class="checkout-btn" id="checkoutBtn" disabled>
+        Thanh toán
+      </button>
+    </div>
+
+  </section>
+
+</main>
+
+</div>
+
+<!-- AUTH OVERLAY (dùng chung) -->
+<div class="auth-overlay" id="authOverlay"></div>
+
+<!-- ================= JS ================= -->
+<script src="../js/user-storage.js"></script>
+<script src="../js/auth-header.js"></script>
+<script src="../js/cart.js"></script>
+
+<script>
+  /* =====================
+     PROTECT CART PAGE
+  ===================== */
+  if (!isLoggedIn()) {
+    window.location.href = "../login.html";
+  }
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // sync header counts cho cart page
+    updateFavCount?.();
+    updateCartCount?.();
+  });
+</script>
+
+</body>
+</html>

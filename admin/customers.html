@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="css/admin.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+<div class="admin-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+  <!-- LOGO -->
+  <a href="dashboard.html" class="logo-box">
+    <img src="../Backend/images/logo.png" alt="Shoe Admin Logo">
+  </a>
+
+  <!-- MENU TRÊN -->
+  <ul class="menu top-menu">
+    <li><a href="dashboard.html" class="menu-link">Dashboard</a></li>
+    <li><a href="products.html" class="menu-link">Sản phẩm</a></li>
+    <li><a href="orders.html" class="menu-link">Đơn hàng</a></li>
+    <li><a href="customers.html" class="menu-link">Khách hàng</a></li>
+    <li><a href="admins.html" class="menu-link">Admin</a></li>
+  </ul>
+
+  <!-- MENU DƯỚI -->
+  <div class="bottom-menu">
+    <div class="divider"></div>
+    <a href="settings.html" class="menu-link setting">Cài đặt</a>
+    <a href="logout.html" class="menu-link logout">Đăng xuất</a>
+  </div>
+</aside>
+
+
+  <!-- MAIN -->
+  <div class="main-content">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="left">
+        <h3 id="pageTitle">Dashboard</h3>
+      </div>
+
+      <div class="right">
+        <div class="notification">
+          <span class="material-symbols-outlined">notifications</span>
+          <span class="badge">3</span>
+        </div>
+
+        <div class="admin-info">
+          <img src="avatar.png" alt="avatar">
+          <span class="admin-name">Admin Thuỷ</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- NỘI DUNG TRANG -->
+    <div class="content">
+      Nội dung trang ở đây
+    </div>
+
+  </div>
+</div>
+
+<script src="js/admins.js"></script>
+</body>
+</html>

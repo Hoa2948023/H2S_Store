@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>H2T Sneakers</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/home.css">
+
+  <!-- Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+<div class="page-wrapper">
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar">
+    <div class="top-left lang-switch" id="langSwitch">
+      <img id="langFlag" src="https://flagcdn.com/w20/vn.png" alt="VN">
+      <span id="langText">VN</span>
+    </div>
+
+    <div class="top-right">
+      <a href="#"><span class="material-symbols-outlined">location_on</span> Cửa hàng</a>
+      <a href="#"><span class="material-symbols-outlined">local_shipping</span> Theo dõi đơn</a>
+      <a href="#"><span class="material-symbols-outlined">help</span> Trợ giúp</a>
+    </div>
+  </div>
+
+  <!-- ===== MAIN NAV ===== -->
+  <div class="main-nav">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <a href="index.html">
+        <img src="Backend/images/logo.png" alt="H2T Sneakers">
+      </a>
+    </div>
+
+    <!-- MENU -->
+    <nav class="menu">
+      <div class="menu-item"><a href="#">Trang Chủ</a></div>
+
+      <div class="menu-item has-sub">
+        <a href="shoes.html">Giày</a>
+        <div class="sub-menu">
+          <a href="#">Cổ cao</a>
+          <a href="#">Cổ thấp</a>
+          <a href="#">Classic Chuck</a>
+          <a href="#">Run Star Trainer</a>
+          <a href="#">Giày đế cao</a>
+        </div>
+      </div>
+
+      <div class="menu-item has-sub">
+        <a href="#">Trang Phục</a>
+        <div class="sub-menu">
+          <a href="#">Quần</a>
+          <a href="#">Áo</a>
+          <a href="#">Áo khoác</a>
+        </div>
+      </div>
+
+      <div class="menu-item has-sub">
+        <a href="#">Phụ Kiện</a>
+        <div class="sub-menu">
+          <a href="#">Balo</a>
+          <a href="#">Túi</a>
+          <a href="#">Nón</a>
+          <a href="#">Khác</a>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <a href="#">Phiên bản giới hạn</a>
+      </div>
+     
+
+            <div class="menu-item has-sub">
+                <a href="#">Sản phẩm mới</a>
+                
+            </div>
+    </nav>
+
+    <!-- ICONS -->
+    <div class="nav-icons" id="navUser">
+
+      <!-- USER -->
+      <div class="nav-icon user-icon-wrapper" id="userIcon">
+        <span class="material-symbols-outlined user-icon">person</span>
+
+        <div id="userMenu" class="user-menu">
+          <span id="userName" class="user-name">Hi, User</span>
+          <span class="dropdown-arrow">▾</span>
+
+          <div class="user-dropdown">
+            <a href="account/account.html">Account</a>
+            <a href="#" id="logoutBtn">Logout</a>
+          </div>
+        </div>
+      </div>
+
+    <!-- FAVORITE -->
+<!-- FAVORITE -->
+<div class="fav-wrapper">
+  <a href="account/wishlist.html" class="nav-icon fav-header">
+        <span class="material-symbols-outlined">favorite</span>
+        <span class="fav-count" id="favCount">0</span>
+      </a>
+
+  <!-- PREVIEW FAVORITES -->
+  <div class="fav-preview" id="favPreview"></div>
+</div>
+
+
+
+
+      <!-- BAG -->
+      <a href="account/cart.html" class="nav-icon" id="cartBtn">
+  <span class="material-symbols-outlined">shopping_bag</span>
+  <span class="cart-count" id="cartCount">0</span>
+</a>
+
+
+
+      <!-- SEARCH -->
+      <!-- SEARCH -->
+<a href="search.html" class="nav-icon search-box">
+  <span class="material-symbols-outlined">search</span>
+</a>
+
+
+    </div>
+
+  </div>
+</header>
+
+
+
+     
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+ <div class="hero-inner">
+  <div class="hero-text">
+    <span class="subtitle">NEW COLLECTION</span>
+
+    <h1 id="shoeName" class="shoe-title"></h1>
+
+   <a id="shopNowBtn" class="shop-btn" href="#">SHOP NOW</a>
+
+  </div>
+
+  <div class="hero-image">
+    <div class="color-card"></div>
+    <img
+  id="bannerImage"
+  src=""
+  alt="Banner Sneaker"
+  loading="eager"
+/>
+
+  </div>
+</div>
+
+  <div class="dots" id="dots"></div>
+</section>
+
+<!--================= TRENDING =================--> 
+
+<section class="trending-section">
+  <h2 class="trending-title">TRENDING</h2>
+
+  <div class="trending-grid" id="trendingGrid">
+    <!-- JS render -->
+  </div>
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+<section class="products">
+  <div class="section-header">
+    <h2>New Arrivals</h2>
+    <a href="/products" class="view-all">Shop All New Arrivals →</a>
+  </div>
+
+  <div class="product-slider-wrapper">
+    <button class="slider-btn left" id="prevBtn">‹</button>
+
+    <div class="product-list" id="productList">
+      <!-- JS render product-card -->
+    </div>
+
+    <button class="slider-btn right" id="nextBtn">›</button>
+  </div>
+</section>
+
+
+<section class="category-banner">
+  <div class="banner-slider" id="bannerSlider">
+
+    <!-- BANNER QUẦN ÁO -->
+    <a href="/category/clothing" class="banner-item">
+      <img src="Backend/images/banner-idol.png" alt="Clothing Banner">
+      <div class="banner-overlay">
+        <h2>Clothing Collection</h2>
+        <span class="banner-btn">SHOP NOW</span>
+      </div>
+    </a>
+
+    <!-- BANNER PHỤ KIỆN -->
+    <a href="/category/accessories" class="banner-item">
+      <img src="Backend/images/banner2.png" alt="Accessories Banner">
+      <div class="banner-overlay">
+  <h2>ACCESSORIES</h2>
+
+  <p>ELEVATE YOUR EVERYDAY STREET LOOK</p>
+
+  <span class="banner-btn">SHOP NOW</span>
+</div>
+
+    </a>
+
+  </div>
+</section>
+
+<!-- ================= CATEGORY BLOCKS ================= -->
+<section class="category-blocks">
+  <div class="category-container">
+
+    <a href="#" class="category-item">
+      <div class="category-image">
+        <img src="Backend/images/cart3.png" alt="Giày">
+      </div>
+      <span class="category-label">GIÀY</span>
+    </a>
+
+    <a href="#" class="category-item">
+      <div class="category-image">
+        <img src="Backend/images/cart1.png" alt="Trang phục">
+      </div>
+      <span class="category-label">TRANG PHỤC</span>
+    </a>
+
+    <a href="#" class="category-item">
+      <div class="category-image">
+        <img src="Backend/images/cart2.png" alt="Phụ kiện">
+      </div>
+      <span class="category-label">PHỤ KIỆN</span>
+    </a>
+
+  </div>
+</section>
+<!-- ================= EXPLORE CONVERSE ================= -->
+<section class="explore-converse">
+  <h2 class="explore-title">Khám Phá H2T Sneaker</h2>
+
+  <div class="explore-grid">
+
+    <!-- 3 Ô LỚN -->
+    <a href="#" class="explore-item big">
+      → Tất Cả<br>Giày
+    </a>
+
+    <a href="#" class="explore-item big">
+      → Tất Cả<br>Trang Phục
+    </a>
+
+    <a href="#" class="explore-item big">
+      → Tất Cả<br>Phụ Kiện
+    </a>
+
+    <!-- 6 Ô NHỎ -->
+    <a href="#" class="explore-item small">→ Chuck 70</a>
+    <a href="#" class="explore-item small">→ Run Star Trainer</a>
+    <a href="#" class="explore-item small">→ All Star</a>
+
+    <a href="#" class="explore-item small">→ Quần & Áo</a>
+    <a href="#" class="explore-item small">→ Balo</a>
+    <a href="#" class="explore-item small">→ Phụ Kiện</a>
+
+  </div>
+</section>
+<!-- ================= SERVICE INFO ================= -->
+<section class="service-info">
+  <div class="service-grid">
+
+    <div class="service-item">
+      <span class="material-symbols-outlined service-icon">
+        local_shipping
+      </span>
+      <h4>Giao Hàng Miễn Phí Hỏa Tốc</h4>
+      <p>Miễn Phí Vận Chuyển Toàn Quốc</p>
+      <a href="#">Xem Thêm</a>
+    </div>
+
+    <div class="service-item">
+      <span class="material-symbols-outlined service-icon">
+        replay
+      </span>
+      <h4>Miễn Phí Trả Phí</h4>
+      <p>Điều Khoản và Điều Kiện Áp Dụng</p>
+      <a href="#">Xem Thêm</a>
+    </div>
+
+    <div class="service-item">
+      <div class="social-icons">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+      </div>
+      <h4>Follow Us</h4>
+      <p>
+        Cập nhật tin tức mới nhất về Converse trên các kênh truyền thông
+        xã hội của chúng tôi.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h4>Never Miss a Beat</h4>
+            <p>
+                Be the first to hear about product launches,
+                collaborations, and more when you sign up for our emails.
+            </p>
+
+            <div class="email-box">
+    <input type="email" placeholder="Enter your email address">
+    <button type="submit">
+        <span class="arrow">→</span>
+    </button>
+</div>
+
+
+            <small>
+                By signing up, you agree to receive any communications from us and
+                you have read our <a href="#">Privacy Policy</a> and
+                <a href="#">Terms & Conditions</a>.
+            </small>
+        </div>
+
+        <div class="footer-col">
+    <h4>Find a Store</h4>
+    <p>Follow Us:</p>
+    <div class="social">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+    </div>
+</div>
+
+
+        <div class="footer-col">
+            <h4>Get Help</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Order Status</a>
+            <a href="#">FAQs</a>
+            <a href="#">Size Guide</a>
+            <a href="#">Return Policy</a>
+            <a href="#">How to Order</a>
+            <a href="#">Shipping & Delivery Information</a>
+            <a href="#">Payment Information</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>About Us</h4>
+            <a href="#">About Converse</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © Copyright 2023 Magna Management Asia (MMA) Co., Ltd. All rights reserved.<br>
+        Address: Unit14-02, 14th Floor, Lottery Tower, 10Km Nguyen Trai, Ward 09,
+        District 5, HCMC, Viet Nam | Tax code: 0314853023 | Hotline: 028.38301111 Ext. 0
+    </div>
+</footer>
+
+
+<!-- ================= SIGN IN MODAL ================= -->
+<div class="auth-overlay" id="authOverlay">
+  <div class="auth-modal">
+
+    <button class="auth-close" id="closeAuth">&times;</button>
+
+    <h2>Sign In</h2>
+
+    <p class="auth-switch">
+      Don’t have an account? <a href="Register.html">Sign Up</a>
+    </p>
+
+    <form id="loginForm">
+      <label>Email</label>
+      <input type="email" required>
+
+      <label>Password</label>
+      <input type="password" required>
+
+      <button type="submit" class="auth-btn">Sign In</button>
+    </form>
+
+    <a href="ForgotPwd.html" class="forgot-pass">
+  Forgot Your Password?
+</a>
+
+    <button type="button" class="google-btn" id="googleLoginBtn">
+      <i class="fa-brands fa-google"></i>
+      Sign in with Google
+    </button>
+
+  </div>
+</div>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="js/auth-modal.js"></script>
+<script src="js/auth-header.js"></script>
+<script src="js/favorite.js"></script>
+
+<script type="module" src="js/firebase-auth.js"></script>
+<script type="module" src="js/login.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/user-storage.js"></script>
+<script src="js/home.js"></script>
+
+
+</div>
+<!-- CHAT WIDGET -->
+<div class="chat-widget">
+  <!-- Icon -->
+  <div class="chat-toggle" id="chatToggle">
+    <span class="material-symbols-outlined">chat</span>
+  </div>
+
+  <!-- Box -->
+  <div class="chat-box" id="chatBox">
+    <div class="chat-header">
+      <span>H2T Support</span>
+      <button id="chatClose">×</button>
+    </div>
+
+    <div class="chat-body">
+      <div class="chat-msg bot">
+        👋 Chào bạn! Mình có thể giúp gì cho bạn?
+      </div>
+    </div>
+
+    <div class="chat-footer">
+      <input type="text" placeholder="Nhập tin nhắn..." disabled>
+      <button disabled>➤</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

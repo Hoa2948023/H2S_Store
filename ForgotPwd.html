@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>H2T Sneakers</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/style.css">
+  
+  <link rel="stylesheet" href="styles/forgot-password.css">
+
+  <!-- Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+<div class="page-wrapper">
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar">
+    <div class="top-left lang-switch" id="langSwitch">
+      <img id="langFlag" src="https://flagcdn.com/w20/vn.png" alt="VN">
+      <span id="langText">VN</span>
+    </div>
+
+    <div class="top-right">
+      <a href="#"><span class="material-symbols-outlined">location_on</span> Cửa hàng</a>
+      <a href="#"><span class="material-symbols-outlined">local_shipping</span> Theo dõi đơn</a>
+      <a href="#"><span class="material-symbols-outlined">help</span> Trợ giúp</a>
+    </div>
+  </div>
+
+  <!-- ===== MAIN NAV ===== -->
+  <div class="main-nav">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <a href="index.html">
+        <img src="Backend/images/logo.png" alt="H2T Sneakers">
+      </a>
+    </div>
+
+    <!-- MENU -->
+    <nav class="menu">
+      <div class="menu-item"><a href="#">Trending</a></div>
+
+      <div class="menu-item has-sub">
+        <a href="#">Giày</a>
+        <div class="sub-menu">
+          <a href="#">Cổ cao</a>
+          <a href="#">Cổ thấp</a>
+          <a href="#">Classic Chuck</a>
+          <a href="#">Run Star Trainer</a>
+          <a href="#">Giày đế cao</a>
+        </div>
+      </div>
+
+      <div class="menu-item has-sub">
+        <a href="#">Trang Phục</a>
+        <div class="sub-menu">
+          <a href="#">Quần</a>
+          <a href="#">Áo</a>
+          <a href="#">Áo khoác</a>
+        </div>
+      </div>
+
+      <div class="menu-item has-sub">
+        <a href="#">Phụ Kiện</a>
+        <div class="sub-menu">
+          <a href="#">Balo</a>
+          <a href="#">Túi</a>
+          <a href="#">Nón</a>
+          <a href="#">Khác</a>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <a href="#">Phiên bản giới hạn</a>
+      </div>
+    </nav>
+
+    <!-- ICONS -->
+    <div class="nav-icons" id="navUser">
+
+      <!-- USER -->
+      <div class="nav-icon user-icon-wrapper" id="userIcon">
+        <span class="material-symbols-outlined user-icon">person</span>
+
+        <div id="userMenu" class="user-menu">
+          <span id="userName" class="user-name">Hi, User</span>
+          <span class="dropdown-arrow">▾</span>
+
+          <div class="user-dropdown">
+            <a href="account.html">Account</a>
+            <a href="#" id="logoutBtn">Logout</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAVORITE -->
+      <a href="#" class="nav-icon">
+        <span class="material-symbols-outlined">favorite</span>
+      </a>
+
+      <!-- BAG -->
+      <a href="#" class="nav-icon">
+        <span class="material-symbols-outlined">shopping_bag</span>
+      </a>
+
+      <!-- SEARCH -->
+      <a href="#" class="nav-icon search-box">
+        <span class="material-symbols-outlined">search</span>
+      </a>
+
+    </div>
+
+  </div>
+</header>
+
+
+<body>
+
+  <div class="forgot-container">
+    <h1>Forgot Your Password?</h1>
+    <hr />
+
+    <p class="desc">
+      Please enter your email address below to receive a password reset link.
+    </p>
+
+    <form id="forgotForm">
+      <label for="email">
+        Email <span>*</span>
+      </label>
+
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        required
+        autocomplete="email"
+      />
+
+      <button type="submit">
+        Reset My Password
+      </button>
+    </form>
+
+    <a href="index.html" class="back-link">
+      ← Back to Sign In
+    </a>
+  </div>
+ <!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h4>Never Miss a Beat</h4>
+            <p>
+                Be the first to hear about product launches,
+                collaborations, and more when you sign up for our emails.
+            </p>
+
+            <div class="email-box">
+    <input type="email" placeholder="Enter your email address">
+    <button type="submit">
+        <span class="arrow">→</span>
+    </button>
+</div>
+
+
+            <small>
+                By signing up, you agree to receive any communications from us and
+                you have read our <a href="#">Privacy Policy</a> and
+                <a href="#">Terms & Conditions</a>.
+            </small>
+        </div>
+
+        <div class="footer-col">
+    <h4>Find a Store</h4>
+    <p>Follow Us:</p>
+    <div class="social">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+    </div>
+</div>
+
+
+        <div class="footer-col">
+            <h4>Get Help</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Order Status</a>
+            <a href="#">FAQs</a>
+            <a href="#">Size Guide</a>
+            <a href="#">Return Policy</a>
+            <a href="#">How to Order</a>
+            <a href="#">Shipping & Delivery Information</a>
+            <a href="#">Payment Information</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>About Us</h4>
+            <a href="#">About Converse</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © Copyright 2023 Magna Management Asia (MMA) Co., Ltd. All rights reserved.<br>
+        Address: Unit14-02, 14th Floor, Lottery Tower, 10Km Nguyen Trai, Ward 09,
+        District 5, HCMC, Viet Nam | Tax code: 0314853023 | Hotline: 028.38301111 Ext. 0
+    </div>
+</footer>
+  <!-- ⚠️ BẮT BUỘC type="module" -->
+  <script type="module" src="js/forgot-password.js"></script>
+</body>
+</html>

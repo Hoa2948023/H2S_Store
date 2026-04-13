@@ -1,0 +1,273 @@
+/* =====================
+   SEARCH PAGE LAYOUT
+===================== */
+
+.search-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+}
+
+/* =====================
+   LEFT CATEGORY BLOCK
+===================== */
+
+.search-categories {
+  width: 560px;
+  padding: 24px;
+  display: flex;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+/* ----- LEFT BIG COLUMN ----- */
+.category-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ----- RIGHT SMALL COLUMN ----- */
+.category-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* =====================
+   CARD SIZE LOGIC
+   2 big = 3 small
+===================== */
+
+.category-card.big {
+  height: calc((100% - 16px) / 2);
+}
+
+.category-card.small {
+  height: calc((100% - 32px) / 3);
+}
+
+/* =====================
+   CARD COMMON
+===================== */
+
+.category-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.06);
+}
+
+/* =====================
+   OVERLAY
+===================== */
+
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  background: rgba(0,0,0,.35);
+  color: #fff;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.category-overlay.center {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.category-overlay h3 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.category-overlay ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.category-overlay li {
+  margin-bottom: 6px;
+}
+
+.category-overlay a {
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  opacity: .85;
+}
+
+.category-overlay a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* =====================
+   RIGHT SEARCH AREA
+===================== */
+
+.search-main {
+  flex: 1;
+  padding: 90px 120px;
+}
+
+/* TITLE */
+/* TITLE */
+.search-main h1 {
+  font-size: 44px;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+  margin-top: -20px; /* ĐẨY SEARCH LÊN */
+}
+
+
+/* =====================
+   SEARCH INPUT – FINAL FIX
+   (Converse style)
+===================== */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 64px;
+
+  border-bottom: 2px solid #111;
+  background: transparent;
+
+  padding: 0;
+  margin-bottom: 60px;
+}
+
+/* INPUT */
+.search-box input {
+  flex: 1;
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+  color: #111;
+
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* PLACEHOLDER */
+.search-box input::placeholder {
+  color: #aaa;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+/* BUTTON (ICON SEARCH) */
+.search-box button {
+  border: none;
+  background: transparent;
+
+  font-size: 22px;
+  cursor: pointer;
+
+  padding-left: 16px;
+  color: #111;
+}
+
+/* FOCUS EFFECT */
+/* FOCUS EFFECT – CLEAN */
+.search-box:focus-within {
+  border-bottom-color: #111;
+  background: transparent;
+}
+.search-box:hover {
+  background: transparent;
+}
+.search-box input {
+  padding-bottom: 6px;
+}
+
+
+/* =====================
+   TOP SEARCH
+===================== */
+
+.top-search-title {
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+/* =====================
+   SEARCH RESULT
+===================== */
+
+.search-results {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.search-item {
+  text-align: center;
+}
+
+.search-thumb img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+}
+
+.search-name {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.search-price {
+  font-size: 14px;
+  font-weight: bold;
+}
+.cart-icon {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+
+  background: #d0021b;
+  color: #fff;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  display: none; /* mặc định ẩn */
+}

@@ -1,0 +1,215 @@
+/* =========================
+   RESET + BASE
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(180deg, #5a5d67, #020617);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* LOGO */
+.logo-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.logo-box img {
+  max-width: 140px;
+  object-fit: contain;
+}
+
+/* MENU CHUNG */
+.menu {
+  list-style: none;
+}
+
+.menu li {
+  margin-bottom: 14px;
+}
+
+.menu-link {
+  display: block;
+  padding: 14px 18px;
+  font-size: 16px;
+  color: #cbd5f5;
+  text-decoration: none;
+  border-radius: 14px;
+  transition: all 0.25s ease;
+}
+
+/* HOVER */
+.menu-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+/* ACTIVE */
+.menu-link.active {
+  background: #4f6ef7;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(79, 110, 247, 0.4);
+}
+
+/* MENU TRÊN */
+.top-menu {
+  flex: 1;
+}
+
+/* MENU DƯỚI */
+.bottom-menu {
+  margin-top: auto;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+  margin: 18px 0;
+}
+
+/* SETTING */
+.setting {
+  color: #e0e7ff;
+}
+
+/* LOGOUT */
+.logout {
+  color: #f87171;
+}
+
+.logout:hover {
+  background: rgba(248, 113, 113, 0.15);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.main-content {
+  margin-left: 240px; /* đúng bằng sidebar */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  height: 68px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+}
+
+/* TITLE */
+.header h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* RIGHT AREA */
+.header .right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/* NOTIFICATION */
+.notification {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.notification:hover {
+  background: #f1f5f9;
+}
+
+.notification .material-symbols-outlined {
+  font-size: 26px;
+  color: #334155;
+}
+
+.notification .badge {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+/* ADMIN INFO */
+.admin-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 12px;
+  border-left: 1px solid #e5e7eb;
+}
+
+.admin-info img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.admin-name {
+  font-weight: 500;
+  color: #0f172a;
+}
+
+/* =========================
+   CONTENT
+========================= */
+.content {
+  padding: 24px;
+  background: #f8fafc;
+  min-height: calc(100vh - 64px);
+}

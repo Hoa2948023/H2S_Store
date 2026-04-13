@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tạo Admin</title>
+  <link rel="stylesheet" href="css/admin-auth.css">
+</head>
+<body>
+
+<div class="auth-container">
+  <h2>Tạo tài khoản Admin</h2>
+
+  <form id="registerForm">
+    <input type="text" id="name" placeholder="Tên admin" required />
+    <input type="email" id="email" placeholder="Email admin" required />
+    <input type="password" id="password" placeholder="Mật khẩu" required />
+
+    <button type="submit">Tạo admin</button>
+  </form>
+
+  <p class="error" id="errorMsg"></p>
+</div>
+
+<script src="js/admin-register.js"></script>
+</body>
+</html>

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tạo Tài Khoản</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  
+/>
+
+</head>
+<body>
+    <div class="page-wrapper">
+    <!-- HEADER -->
+<header class="site-header">
+    <!-- TOP BAR -->
+<div class="top-bar">
+    <div class="top-left lang-switch" id="langSwitch">
+        <img id="langFlag" src="https://flagcdn.com/w20/vn.png" alt="VN">
+        <span id="langText">VN</span>
+    </div>
+
+    <div class="top-right">
+        <a href="#">
+            <span class="material-symbols-outlined">location_on</span>
+            <span class="txt" data-vn="Cửa hàng" data-en="Store Locator">Cửa hàng</span>
+        </a>
+        <a href="#">
+            <span class="material-symbols-outlined">local_shipping</span>
+            <span class="txt" data-vn="Theo dõi đơn" data-en="Track Order">Theo dõi đơn</span>
+        </a>
+        <a href="#">
+            <span class="material-symbols-outlined">help</span>
+            <span class="txt" data-vn="Trợ giúp" data-en="Help">Trợ giúp</span>
+        </a>
+    </div>
+</div>
+
+
+    
+    <div class="main-nav">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <a href="/">
+                <img src="Backend/images/logo.png" alt="H2T Sneakers">
+            </a>
+        </div>
+
+        <!-- MENU -->
+        <nav class="menu">
+            <div class="menu-item"><a href="index.html">Trang chủ</a></div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Giày</a>
+                <div class="sub-menu">
+                    <a href="#">Cổ cao</a>
+                    <a href="#">Cổ thấp</a>
+                    <a href="#">Classic Chuck</a>
+                    <a href="#">Run Star Trainer</a>
+                    <a href="#">Giày đế cao</a>
+                </div>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Trang Phục</a>
+                <div class="sub-menu">
+                    <a href="#">Quần</a>
+                    <a href="#">Áo</a>
+                    <a href="#">Áo khoác</a>
+                </div>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Phụ Kiện</a>
+                <div class="sub-menu">
+                    <a href="#">Balo</a>
+                    <a href="#">Túi</a>
+                    <a href="#">Nón</a>
+                    <a href="#">Khác</a>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <a href="#">Phiên bản giới hạn</a>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Sản phẩm mới</a>
+                <div class="sub-menu">
+                    <a href="#">Tin tức</a>
+                    <a href="#">Bài PR sản phẩm</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ICONS -->
+        <div class="nav-icons">
+    <a href="#" class="nav-icon" id="openAuth">
+        <span class="material-symbols-outlined">person</span>
+    </a>
+
+ <!-- FAVORITE -->
+<div class="fav-wrapper">
+  <a
+    href="#"
+    class="nav-icon"
+    
+  >
+    <span class="material-symbols-outlined">favorite</span>
+    
+  </a>
+
+  <!-- PREVIEW FAVORITES -->
+  <div class="fav-preview" id="favPreview"></div>
+</div>
+  
+
+    <a href="#" class="nav-icon">
+        <span class="material-symbols-outlined">shopping_bag</span>
+    </a>
+
+    <a href="#" class="nav-icon search-box">
+        <span class="material-symbols-outlined">search</span>
+    </a>
+</div>
+
+
+</div>
+
+</header>
+
+
+
+    <!-- Banner -->
+    <div class="banner_register">
+        <div class="banner-content">
+            <h1 class="i18n"
+                data-vn="Tạo Tài Khoản"
+                data-en="Create Account">
+                Tạo Tài Khoản</h1>
+            <p class="i18n"
+                data-vn="Với tài khoản H2T Sneakers của bạn, tận hưởng giao hàng và trả lại miễn phí,
+                thanh toán nhanh hơn và trải nghiệm cá nhân hóa hơn. Bạn có thể lưu các
+                mục yêu thích của mình khi mua sắm và truy cập các bản phát hành mới
+                cùng như các ưu đãi đặc biệt."
+                data-en="With your H2T Sneakers account, enjoy free shipping and returns,faster checkout, and a more personalized experience. You can save your
+                favorites when shopping and access new releases
+                as well as special offers.">
+                
+                Với tài khoản H2T Sneakers của bạn, tận hưởng giao hàng và trả lại miễn phí,
+                thanh toán nhanh hơn và trải nghiệm cá nhân hóa hơn. Bạn có thể lưu các
+                mục yêu thích của mình khi mua sắm và truy cập các bản phát hành mới
+                cùng như các ưu đãi đặc biệt.
+            </p>
+        </div>
+    </div>
+
+    <!-- Main -->
+    <div class="container_register">
+
+        <!-- Form -->
+<form class="form-section" id="register-form">
+
+    <p class="note i18n"
+       data-vn="Vui lòng điền đầy đủ các thông tin bên dưới:"
+       data-en="Please fill in the fields below:">
+        Vui lòng điền đầy đủ các thông tin bên dưới:
+    </p>
+
+    <label class="i18n" data-vn="Tên" data-en="First Name">
+         <span class="required">*</span>
+         <span class="i18n-text">
+            Tên
+         </span>
+    </label>
+    <input type="text" id="first-name"
+           placeholder="Điền vào Tên của bạn"
+           data-vn-placeholder="Điền vào Tên của bạn"
+           data-en-placeholder="Enter your first name"
+           required>
+
+    <label class="i18n" data-vn="Họ" data-en="Last Name">
+        <span class="required">*</span>
+        <span class="i18n-text">
+            Họ
+        </span>
+    </label>
+    <input type="text" id="last-name"
+           placeholder="Điền vào Họ của bạn"
+           data-vn-placeholder="Điền vào Họ của bạn"
+           data-en-placeholder="Enter your last name"
+           required>
+
+    <label class="i18n" data-vn="Ngày sinh" data-en="Date of Birth">
+         <span class="required">*</span>
+         <span class="i18n-text">Ngày sinh</span>
+    </label>
+
+    <div class="dob">
+        <select id="day" required>
+            <option value="" disabled selected
+                    data-vn="Ngày"
+                    data-en="Day">
+                Ngày
+            </option>
+        </select>
+
+        <select id="month" required>
+            <option value="" disabled selected
+                    data-vn="Tháng"
+                    data-en="Month">
+                Tháng
+            </option>
+        </select>
+
+        <select id="year" required>
+            <option value="" disabled selected
+                    data-vn="Năm"
+                    data-en="Year">
+                Năm
+            </option>
+        </select>
+    </div>
+
+    <div class="error-message i18n" id="dob-error"
+         data-vn="Ngày sinh không hợp lệ."
+         data-en="Invalid date of birth.">
+        Ngày sinh không hợp lệ.
+    </div>
+
+    <div class="error-message i18n" id="age-error"
+         data-vn="Bạn phải đủ 18 tuổi trở lên để đăng ký."
+         data-en="You must be at least 18 years old to register.">
+        Bạn phải đủ 18 tuổi trở lên để đăng ký.
+    </div>
+
+    <label class="i18n" data-vn="Giới tính" data-en="Gender">
+         <span class="required">*</span>
+         <span class="i18n-text">Giới tính</span>
+    </label>
+
+    <div class="gender">
+        <label>
+            <input type="radio" name="gender" value="Nam" required>
+            <span class="i18n" data-vn="Nam" data-en="Male">Nam</span>
+        </label>
+        <label>
+            <input type="radio" name="gender" value="Nữ">
+            <span class="i18n" data-vn="Nữ" data-en="Female">Nữ</span>
+        </label>
+        <label>
+            <input type="radio" name="gender" value="Khác">
+            <span class="i18n" data-vn="Khác" data-en="Other">Khác</span>
+        </label>
+    </div>
+
+    <label class="i18n" data-vn="Số điện thoại" data-en="Phone Number">
+        <span class="i18n-text">Số điện thoại</span> <span class="required">*</span>
+    </label>
+    <input type="text" id="phone"
+           placeholder="Điền vào Số điện thoại của bạn"
+           data-vn-placeholder="Điền vào Số điện thoại của bạn"
+           data-en-placeholder="Enter your phone number"
+           required>
+
+    <div class="error-message i18n" id="phone-error"
+         data-vn="Số điện thoại phải từ 10 đến 11 chữ số và chỉ gồm số."
+         data-en="Phone number must be 10–11 digits and contain numbers only.">
+        Số điện thoại phải từ 10 đến 11 chữ số và chỉ gồm số.
+    </div>
+
+    <label class="i18n" data-vn="Email" data-en="Email">
+        <span class="i18n-text">Email</span> <span class="required">*</span>
+    </label>
+    <input type="text" id="email"
+           placeholder="Điền vào địa chỉ Email của bạn"
+           data-vn-placeholder="Điền vào địa chỉ Email của bạn"
+           data-en-placeholder="Enter your email address"
+           required>
+
+    <div class="error-message i18n" id="email-error"
+         data-vn="Email chưa đúng định dạng."
+         data-en="Invalid email format.">
+        Email chưa đúng định dạng.
+    </div>
+
+    <label class="i18n" data-vn="Mật khẩu" data-en="Password">
+        <span class="i18n-text">Mật khẩu</span> <span class="required">*</span>
+    </label>
+
+    <div class="password-wrapper">
+        <input type="password" id="password"
+               placeholder="Nhập mật khẩu của bạn"
+               data-vn-placeholder="Nhập mật khẩu của bạn"
+               data-en-placeholder="Enter your password"
+               required>
+        <span class="material-symbols-outlined toggle-password">visibility</span>
+    </div>
+
+    <div class="error-message i18n" id="password-error"
+         data-vn="Mật khẩu phải tối thiểu 8 ký tự, gồm chữ và số."
+         data-en="Password must be at least 8 characters and include letters and numbers.">
+        Mật khẩu phải tối thiểu 8 ký tự, gồm chữ và số.
+    </div>
+
+    <label class="i18n" data-vn="Nhập lại mật khẩu" data-en="Confirm Password">
+        <span class="i18n-text">Nhập lại mật khẩu</span> <span class="required">*</span>
+    </label>
+
+    <div class="password-wrapper">
+        <input type="password" id="confirm-password"
+               placeholder="Nhập lại mật khẩu"
+               data-vn-placeholder="Nhập lại mật khẩu"
+               data-en-placeholder="Confirm your password"
+               required>
+        <span class="material-symbols-outlined toggle-password">visibility</span>
+    </div>
+
+    <div class="error-message i18n" id="confirm-password-error"
+         data-vn="Mật khẩu không trùng khớp."
+         data-en="Passwords do not match.">
+        Mật khẩu không trùng khớp.
+    </div>
+
+    <label class="i18n"
+           data-vn="Bằng cách đăng ký tại đây, tôi đã đọc và đồng ý với các Điều khoản và Điều kiện của H2T Sneakers"
+           data-en="By registering here, I have read and agree to the Terms & Conditions of H2T Sneakers">
+        <input type="checkbox" id="agree" required>
+        <span class="required">*</span>
+        <span class="i18n-text">
+        Bằng cách đăng ký tại đây, tôi đã đọc và đồng ý với các Điều khoản và Điều kiện của H2T Sneakers
+        </span>
+    </label>
+
+    <button type="submit" id="submit-btn"
+            class="i18n"
+            data-vn="Đăng ký"
+            data-en="Register">
+        Đăng ký
+    </button>
+
+</form>
+
+<!-- Benefits -->
+<div class="benefit-section">
+
+    <h2 class="i18n"
+        data-vn="Quyền Lợi Thành Viên"
+        data-en="Member Benefits">
+        Quyền Lợi Thành Viên
+    </h2>
+
+    <p class="i18n"
+       data-vn="Một tài khoản để thanh toán cực nhanh, lưu các mục yêu thích của bạn, và nhận các đề xuất được cá nhân hóa trên H2T Sneakers"
+       data-en="One account for fast checkout, saving your favorites, and receiving personalized recommendations on H2T Sneakers">
+        Một tài khoản để thanh toán cực nhanh, lưu các mục yêu thích của bạn,
+        và nhận các đề xuất được cá nhân hóa trên H2T Sneakers
+    </p>
+
+    <ul>
+        <li>
+            <span class="material-symbols-outlined">delivery_truck_speed</span>
+            <span class="i18n"
+                  data-vn="Giao hàng miễn phí hỏa tốc"
+                  data-en="Free express shipping">
+                Giao hàng miễn phí hỏa tốc
+            </span>
+        </li>
+        <li>
+            <span class="material-symbols-outlined">sync_alt</span>
+            <span class="i18n"
+                  data-vn="Trả hàng dễ dàng"
+                  data-en="Easy returns">
+                Trả hàng dễ dàng
+            </span>
+        </li>
+        <li>
+            <span class="material-symbols-outlined">favorite</span>
+            <span class="i18n"
+                  data-vn="Lưu yêu thích của bạn"
+                  data-en="Save your favorites">
+                Lưu yêu thích của bạn
+            </span>
+        </li>
+        <li>
+            <span class="material-symbols-outlined">star_shine</span>
+            <span class="i18n"
+                  data-vn="Sản phẩm mới ra mắt & ưu đãi đặc biệt"
+                  data-en="New releases & exclusive offers">
+                Sản phẩm mới ra mắt & ưu đãi đặc biệt
+            </span>
+        </li>
+    </ul>
+
+</div>
+</div>
+
+
+
+
+    <!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h4>Never Miss a Beat</h4>
+            <p>
+                Be the first to hear about product launches,
+                collaborations, and more when you sign up for our emails.
+            </p>
+
+            <div class="email-box">
+    <input type="email" placeholder="Enter your email address">
+    <button type="submit">
+        <span class="arrow">→</span>
+    </button>
+</div>
+
+
+            <small>
+                By signing up, you agree to receive any communications from us and
+                you have read our <a href="#">Privacy Policy</a> and
+                <a href="#">Terms & Conditions</a>.
+            </small>
+        </div>
+
+        <div class="footer-col">
+    <h4>Find a Store</h4>
+    <p>Follow Us:</p>
+    <div class="social">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+    </div>
+</div>
+
+
+        <div class="footer-col">
+            <h4>Get Help</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Order Status</a>
+            <a href="#">FAQs</a>
+            <a href="#">Size Guide</a>
+            <a href="#">Return Policy</a>
+            <a href="#">How to Order</a>
+            <a href="#">Shipping & Delivery Information</a>
+            <a href="#">Payment Information</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>About Us</h4>
+            <a href="#">About Converse</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © Copyright 2023 Magna Management Asia (MMA) Co., Ltd. All rights reserved.<br>
+        Address: Unit14-02, 14th Floor, Lottery Tower, 10Km Nguyen Trai, Ward 09,
+        District 5, HCMC, Viet Nam | Tax code: 0314853023 | Hotline: 028.38301111 Ext. 0
+    </div>
+</footer>
+
+
+    <!-- ===== SIGN IN MODAL ===== -->
+<div class="auth-overlay" id="authOverlay">
+  <div class="auth-modal">
+
+    <!-- CLOSE -->
+    <button class="auth-close" id="closeAuth">&times;</button>
+
+    <h2>Sign In</h2>
+
+    <p class="auth-desc">
+      To get the most out of H2T.vn, enter your account email address and password below.
+    </p>
+
+    <p class="auth-switch">
+      Don’t have an account?
+      <a href="Register.html">Sign Up</a>
+    </p>
+
+    <!-- ===== LOGIN FORM ===== -->
+    <form id="loginForm">
+      <label>Email <span>*</span></label>
+      <input
+        type="email"
+        placeholder="Enter your email address"
+        required
+      >
+
+      <label>Password <span>*</span></label>
+      <input
+        type="password"
+        placeholder="Enter your password"
+        required
+      >
+
+      <button type="submit" class="auth-btn">
+        Sign In
+      </button>
+    </form>
+
+    <!-- ===== FORGOT PASSWORD (GIỮ NGUYÊN) ===== -->
+     <a href="ForgotPwd.html" class="forgot-pass">
+  Forgot Your Password?
+</a>
+
+
+    <!-- ===== GOOGLE LOGIN ===== -->
+   <button type="button" class="google-btn" id="googleLoginBtn">
+  <i class="fa-brands fa-google"></i>
+  Sign in with Google
+</button>
+
+
+
+<script src="js/auth-modal.js"></script>
+<script type="module" src="js/firebase-auth.js"></script>
+<script type="module" src="js/login.js"></script>
+
+<script src="js/auth-header.js"></script>
+<script src="js/script.js"></script>
+
+
+
+
+  </div>
+</div>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Danh sách yêu thích của tôi</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="account.css">
+  
+
+  <!-- Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+<div class="page-wrapper">
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="top-bar">
+    <div class="top-left lang-switch">
+      <img src="https://flagcdn.com/w20/vn.png" alt="VN">
+      <span>VN</span>
+    </div>
+    <div class="top-right">
+      <a href="#"><span class="material-symbols-outlined">location_on</span> Cửa hàng</a>
+      <a href="#"><span class="material-symbols-outlined">local_shipping</span> Theo dõi đơn</a>
+      <a href="#"><span class="material-symbols-outlined">help</span> Trợ giúp</a>
+    </div>
+  </div>
+
+  <div class="main-nav">
+    <div class="logo">
+      <a href="../index.html">
+        <img src="../Backend/images/logo.png" alt="H2T Sneakers">
+      </a>
+    </div>
+
+  <!-- MENU -->
+        <nav class="menu">
+            <div class="menu-item"><a href="index.html">Trang chủ</a></div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Giày</a>
+                <div class="sub-menu">
+                    <a href="#">Cổ cao</a>
+                    <a href="#">Cổ thấp</a>
+                    <a href="#">Classic Chuck</a>
+                    <a href="#">Run Star Trainer</a>
+                    <a href="#">Giày đế cao</a>
+                </div>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Trang Phục</a>
+                <div class="sub-menu">
+                    <a href="#">Quần</a>
+                    <a href="#">Áo</a>
+                    <a href="#">Áo khoác</a>
+                </div>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Phụ Kiện</a>
+                <div class="sub-menu">
+                    <a href="#">Balo</a>
+                    <a href="#">Túi</a>
+                    <a href="#">Nón</a>
+                    <a href="#">Khác</a>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <a href="#">Phiên bản giới hạn</a>
+            </div>
+
+            <div class="menu-item has-sub">
+                <a href="#">Sản phẩm mới</a>
+                <div class="sub-menu">
+                    <a href="#">Tin tức</a>
+                    <a href="#">Bài PR sản phẩm</a>
+                </div>
+            </div>
+        </nav>
+
+    <div class="nav-icons">
+
+      <!-- USER -->
+      <div class="nav-icon user-icon-wrapper" id="userIcon">
+        <span class="material-symbols-outlined">person</span>
+
+        <div id="userMenu" class="user-menu">
+          <span id="userName">Hi, User</span>
+          <span class="dropdown-arrow">▾</span>
+          <div class="user-dropdown">
+            <a href="account.html">Account</a>
+            <a href="../index.html" id="logoutBtn">Logout</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAVORITE -->
+      <a href="wishlist.html" class="nav-icon fav-header">
+        <span class="material-symbols-outlined">favorite</span>
+        <span class="fav-count" id="favCount">0</span>
+      </a>
+
+      <!-- BAG -->
+      <!-- BAG -->
+<a href="cart.html" class="nav-icon" id="cartBtn">
+  <span class="material-symbols-outlined">shopping_bag</span>
+  <span class="cart-count" id="cartCount">0</span>
+</a>
+
+
+
+
+
+      <!-- SEARCH -->
+      <a href="../search.html" class="search-icon">
+  <i class="fa-solid fa-magnifying-glass"></i>
+</a>
+
+    </div>
+  </div>
+</header>
+
+<!-- ================= ACCOUNT ================= -->
+<div class="account-container">
+
+  <aside class="account-sidebar">
+    <ul>
+      <li class="active"><a href="account.html">My Account</a></li>
+      <li><a href="orders.html">Đơn đặt hàng của tôi</a></li>
+      <li><a href="wishlist.html">Danh sách yêu thích</a></li>
+      <li><a href="Address.html">Sổ địa chỉ</a></li>
+      <li><a href="#">Thông tin tài khoản</a></li>
+    </ul>
+  </aside>
+
+  <!-- CONTENT -->
+  <main class="account-content">
+
+    <h1>THÔNG TIN TÀI KHOẢN</h1>
+
+    <!-- CONTACT INFO -->
+    <div class="account-box">
+      <div class="account-left">
+        <h3>Thông tin liên hệ</h3>
+        <p><strong>Pham Hoa</strong></p>
+        <p>hoa068892@gmail.com</p>
+        <div class="account-links">
+          <a href="#">Chỉnh sửa</a> |
+          <a href="#">Đổi mật khẩu</a>
+        </div>
+      </div>
+
+      <div class="account-right">
+        <h3>QR Code</h3>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=MyAccount" alt="QR Code">
+      </div>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="account-box">
+      <h3>Bản tin</h3>
+      <p>Bạn đã đăng ký nhận "General Subscription".</p>
+      <a href="#">Chỉnh sửa</a>
+    </div>
+
+    <!-- ADDRESS -->
+    <div class="account-box">
+      <div class="address-head">
+        <h3>SỔ ĐỊA CHỈ</h3>
+        <a href="#" class="btn-outline">Quản lý địa chỉ</a>
+      </div>
+
+      <div class="address-grid">
+        <div class="address-card">
+          <h4>Địa chỉ thanh toán mặc định</h4>
+          <p>Bạn chưa thiết lập địa chỉ.</p>
+          <a href="#">Sửa địa chỉ</a>
+        </div>
+
+        <div class="address-card">
+          <h4>Địa chỉ giao hàng mặc định</h4>
+          <p>Bạn chưa thiết lập địa chỉ.</p>
+          <a href="#">Sửa địa chỉ</a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+<script src="../js/user-storage.js"></script>
+<script src="../js/auth-header.js"></script>
+<script src="../js/wishlist.js"></script>
+</body>
+</html>
